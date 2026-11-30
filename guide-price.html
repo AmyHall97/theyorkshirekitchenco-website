@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Kitchen Price Guide | The Yorkshire Kitchen Co</title>
+  <meta name="description" content="Guide prices for bespoke, made-to-measure kitchens from The Yorkshire Kitchen Co. Book your free 15-minute call." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#334C42" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+  <!-- TRACKING: add Meta Pixel / GA4 here with async/defer only. -->
+</head>
+<body>
+
+  <!-- NAV: logo + one CTA only -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <img class="nav__logo" src="./logo.webp" width="479" height="151" alt="The Yorkshire Kitchen Co" />
+      <a class="btn btn--sm" href="#calendar">Book My Call</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HEADER: reassurance framing + 4-badge strip (repeated from Page 1) -->
+    <section class="p2-hero">
+      <div class="container">
+        <span class="eyebrow">Thanks &mdash; here's your price guide</span>
+        <h1>See roughly what your bespoke kitchen could cost</h1>
+        <p>
+          Find the kitchen that's closest to yours below. These are honest guide prices, not a final quote &mdash;
+          your exact price is confirmed after your free design visit, with no obligation.
+        </p>
+        <ul class="badges badges--row" aria-label="Why homeowners choose us">
+          <li class="badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#CA8A24" d="M3 21V9l9-6 9 6v12h-6v-7H9v7z"/></svg>
+            Bespoke, Made-to-Measure Kitchens
+          </li>
+          <li class="badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#CA8A24" d="M12 2a5 5 0 110 10 5 5 0 010-10zm-8 19c0-4 3.6-7 8-7s8 3 8 7z"/></svg>
+            Design to Fitting, One Team
+          </li>
+          <li class="badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#CA8A24" d="M6 2h9l5 5v15H6zm8 1.5V8h4.5zM9 12h8v2H9zm0 4h8v2H9z"/></svg>
+            Free, No-Obligation Quotes
+          </li>
+          <li class="badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#CA8A24" d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5zm-1.2 13.6l6-6-1.4-1.4-4.6 4.6-2.2-2.2-1.4 1.4z"/></svg>
+            No Pressure, No Hard Sell
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GUIDE PRICE CARDS — 4 tiers by unit count — matches the GHL survey answers (8 / 12 / 16 / 16+ units).
+         VERIFY tier definitions with client before launch.
+         Find-and-replace every [PRICE] and [STAT] placeholder below. -->
+    <section class="section section--cream">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Guide prices</span>
+          <h2>Which kitchen is most like yours?</h2>
+          <p>Every kitchen is made to measure, supplied and professionally fitted by our team.</p>
+        </div>
+
+        <div class="tiers">
+          <!-- TIER 1 -->
+          <article class="tier">
+            <h3>8 Unit Kitchen</h3>
+            <p class="tier__desc">Smaller and galley kitchens &mdash; around 8 base and wall units.</p>
+            <p class="tier__label">Guide price</p>
+            <p class="tier__price"><!-- [PRICE] Tier 1 guide price -->£X,XXX &ndash; £X,XXX</p>
+            <p class="tier__stat"><!-- [STAT] Tier 1 sales-data line -->X% of our customers choose an 8 unit kitchen</p>
+            <p class="tier__reassure">Clever storage made to fit every centimetre</p>
+            <a class="btn btn--block js-tier" href="#calendar" data-tier="8 Unit Kitchen">Book My Call</a>
+          </article>
+
+          <!-- TIER 2 (most popular — VERIFY with client) -->
+          <article class="tier tier--popular">
+            <span class="tier__flag">Most popular</span>
+            <h3>12 Unit Kitchen</h3>
+            <p class="tier__desc">Medium L-shaped or U-shaped family kitchens &mdash; around 12 units.</p>
+            <p class="tier__label">Guide price</p>
+            <p class="tier__price"><!-- [PRICE] Tier 2 guide price -->£X,XXX &ndash; £X,XXX</p>
+            <p class="tier__stat"><!-- [STAT] Tier 2 sales-data line -->Most popular &mdash; X% of our customers choose this</p>
+            <p class="tier__reassure">Designed around how your family actually uses the room</p>
+            <a class="btn btn--block js-tier" href="#calendar" data-tier="12 Unit Kitchen">Book My Call</a>
+          </article>
+
+          <!-- TIER 3 -->
+          <article class="tier">
+            <h3>16 Unit Kitchen</h3>
+            <p class="tier__desc">Larger kitchens &mdash; around 16 units, often with an island, tall units and integrated appliances.</p>
+            <p class="tier__label">Guide price</p>
+            <p class="tier__price"><!-- [PRICE] Tier 3 guide price -->£XX,XXX &ndash; £XX,XXX</p>
+            <p class="tier__stat"><!-- [STAT] Tier 3 sales-data line -->X% of our customers choose a 16 unit kitchen</p>
+            <p class="tier__reassure">A showpiece kitchen for up to 50% less than the big names<!-- VERIFY: client's "up to 50% less" claim --></p>
+            <a class="btn btn--block js-tier" href="#calendar" data-tier="16 Unit Kitchen">Book My Call</a>
+          </article>
+
+          <!-- TIER 4 / BESPOKE -->
+          <article class="tier">
+            <h3>16+ Units / Bespoke</h3>
+            <p class="tier__desc">Open-plan kitchen-diners, extensions and fully bespoke layouts with 16+ units.</p>
+            <p class="tier__label">Guide price</p>
+            <p class="tier__price"><!-- [PRICE] Tier 4 guide price -->From £XX,XXX</p>
+            <p class="tier__stat"><!-- [STAT] Tier 4 sales-data line -->X% of our customers go fully bespoke</p>
+            <p class="tier__reassure">Priced exactly at your free design visit</p>
+            <a class="btn btn--block js-tier" href="#calendar" data-tier="16+ Units / Bespoke">Book My Call</a>
+          </article>
+        </div>
+
+        <p class="tiers__note">Guide prices include supply and professional fitting. Every quote is bespoke and confirmed after your design visit.<!-- VERIFY: confirm what guide prices include (appliances, worktops, fitting) --></p>
+      </div>
+    </section>
+
+    <!-- CALENDAR — always visible, never hidden. Every Page 2 CTA scrolls here. -->
+    <section class="section calendar-section" id="calendar">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Next step</span>
+          <h2>Book Your 15-Minute Pre-Appointment Call</h2>
+          <p>Pick a time that suits you. We'll talk through your kitchen, your ideas and your budget &mdash; no pressure, no hard sell.</p>
+        </div>
+        <p class="selected-tier" id="selected-tier" aria-live="polite"></p>
+        <div class="calendar-card">
+          <!-- GHL CALENDAR EMBED — PASTED VERBATIM. DO NOT REBUILD OR EDIT. -->
+          <!-- Books a 15-minute pre-appointment call -->
+          <iframe src="https://api.leadconnectorhq.com/widget/booking/6S0DoKHXHYDEk8sSqStg" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="6S0DoKHXHYDEk8sSqStg_1796043152133"></iframe><br><script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>
+          <!-- END GHL CALENDAR EMBED -->
+        </div>
+      </div>
+    </section>
+
+    <!-- YOUR OPTIONS explainer -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Your options</span>
+          <h2>Everything for your kitchen, from one team</h2>
+          <p>Your guide price depends on the size of your room and the options you choose. Every quote is bespoke and confirmed at your free design visit.</p>
+        </div>
+        <div class="features features--4">
+          <div class="feature">
+            <h3>Cabinets &amp; storage</h3>
+            <p>Made-to-measure cabinetry and storage solutions in a wide choice of styles and finishes.</p>
+          </div>
+          <div class="feature">
+            <h3>Worktops &amp; splashbacks</h3>
+            <p>From warm timber effects to stone looks, matched to your cabinets and the way you cook.</p>
+          </div>
+          <div class="feature">
+            <h3>Lighting &amp; accessories</h3>
+            <p>Under-cabinet lighting, feature shelving and the finishing touches that make it yours.</p>
+          </div>
+          <div class="feature">
+            <h3>Appliances &amp; fitting</h3>
+            <p>Quality appliances and fittings, delivered and professionally installed by our fitters.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REINFORCE: process + offer, then back to calendar -->
+    <section class="section section--green">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" style="color:#f0c27a">What happens next</span>
+          <h2>Simple, friendly and no pressure</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Your 15-minute call</h3>
+            <p>We chat through your kitchen, your ideas and your rough budget.</p>
+          </li>
+          <li>
+            <h3>Free design visit</h3>
+            <p>We measure up, listen to your brief and design your kitchen with you.</p>
+          </li>
+          <li>
+            <h3>Delivered &amp; fitted</h3>
+            <p>Your kitchen is delivered and installed by our team, on the dates we agree.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--cream cta-band">
+      <div class="container">
+        <h2>Ready to talk about your new kitchen?</h2>
+        <!-- OFFER: "show home deals and trade deals" are mentioned on the client's site. Replace with a current offer if one is agreed. -->
+        <p>Ask us about our show home and trade deals on your call.</p>
+        <a class="btn" href="#calendar">Book My Call</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: plain text only, no links, no contact info, no coverage area -->
+  <footer class="footer">
+    <div class="container">
+      <img class="footer__logo" src="./logo.webp" width="479" height="151" alt="The Yorkshire Kitchen Co" loading="lazy" />
+      <p class="footer__name">The Yorkshire Kitchen Co</p>
+      <p>Bespoke, made-to-measure kitchens &mdash; designed, supplied and professionally fitted.</p>
+      <p>&copy; <span class="js-year">2026</span> The Yorkshire Kitchen Co. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./guide-price.js"></script>
+</body>
+</html>
